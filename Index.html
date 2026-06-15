@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Missão Agrinho</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+
+<h1>🌱 MISSÃO AGRINHO</h1>
+
+<div class="score">
+⭐ Pontos: <span id="pontos">0</span>
+</div>
+
+<div class="card">
+
+<img id="imagem"
+src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200"
+alt="Fazenda">
+
+<h2 id="titulo">
+Uma grande seca atingiu a fazenda!
+</h2>
+
+<p id="texto">
+O que você fará primeiro?
+</p>
+
+<div id="botoes">
+
+<button onclick="escolher(1)">
+💧 Economizar Água
+</button>
+
+<button onclick="escolher(2)">
+🚜 Ignorar Problema
+</button>
+
+</div>
+
+</div>
+
+<div id="final"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
